@@ -1,0 +1,6 @@
+node_modules
+.next
+.open-next
+out
+open-next-deploy.tar.gz
+*.log
